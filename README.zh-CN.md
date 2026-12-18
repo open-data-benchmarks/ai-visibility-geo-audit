@@ -48,4 +48,4 @@ uvx ai-visibility-geo-audit tco --prompts 30 --runs 4 --engines 6 --pretty
   <img src="https://raw.githubusercontent.com/open-data-benchmarks/ai-visibility-geo-audit/main/assets/architecture.svg" alt="ai-visibility-geo-audit 本地与 6 引擎架构图" width="880" />
 </p>
 
-获取按量付费 Key（零月费、失败行不收费）：[everyinfra.com/en/signup](https://everyinfra.com/en/signup?ref=d2-aivis-a-b1)。
+获取按量付费 Key（零月费、失败行不收费）：[everyinfra.com/en/ai-answers-api](https://everyinfra.com/en/ai-answers-api?ref=d2-aivis-a-b1)。

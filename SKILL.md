@@ -27,7 +27,7 @@ uvx ai-visibility-geo-audit mcp
 Call `generate_geo_prompt_matrix` (or `npx -y ai-visibility-geo-audit prompts --brand "<Brand>" --category "<Category>" --competitors "<C1,C2>" --count 30 --pretty`) to generate 30 buyer-intent prompts across Discovery, Comparison, Alternative, Pricing, and Trust.
 
 ### Step 2: Run Live 6-Engine Queries (`$0.05` for 10×4, `$0.225` for 30×6)
-Set `EVERYINFRA_API_KEY` (get pay-as-you-go key with `$0` monthly floor at `https://everyinfra.com/en/signup?ref=d2-aivis-a-b1`) and call `run_ai_visibility_audit`:
+Set `EVERYINFRA_API_KEY` (get pay-as-you-go key with `$0` monthly floor at `https://everyinfra.com/en/ai-answers-api?ref=d2-aivis-a-b1`) and call `run_ai_visibility_audit`:
 - Automatically chunks jobs to `<=100` rows/job (`POST /api/v1/social/ai_answers/answer`)
 - Sends `Idempotency-Key` on every job to prevent duplicate charges
 - Enforces `max_budget_usd` before spending a cent

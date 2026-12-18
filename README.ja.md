@@ -51,6 +51,6 @@ uvx ai-visibility-geo-audit tco --prompts 30 --runs 4 --engines 6 --pretty
 
 ## セキュリティ・料金・ライセンス
 
-ランタイム依存ゼロ・認証情報収集ゼロ・MIT ライセンス（詳細: [SECURITY.md](./SECURITY.md)）。従量課金 USD カタログ（121 プラットフォーム / 871 機能・月額基本料 `$0`・失敗リクエスト `$0`）: [everyinfra.com/agents.md](https://everyinfra.com/agents.md?ref=d2-aivis-a-b1) · [アカウント作成](https://everyinfra.com/en/signup?ref=d2-aivis-a-b1)。
+ランタイム依存ゼロ・認証情報収集ゼロ・MIT ライセンス（詳細: [SECURITY.md](./SECURITY.md)）。従量課金 USD カタログ（121 プラットフォーム / 871 機能・月額基本料 `$0`・失敗リクエスト `$0`）: [everyinfra.com/agents.md](https://everyinfra.com/agents.md?ref=d2-aivis-a-b1) · [アカウント作成](https://everyinfra.com/en/ai-answers-api?ref=d2-aivis-a-b1)。
 
 <!-- mcp-name: io.github.open-data-benchmarks/ai-visibility-geo-audit -->

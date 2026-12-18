@@ -96,7 +96,7 @@ EVERYINFRA_API_KEY=your_key uvx ai-visibility-geo-audit audit --brand "AcmeData"
 </p>
 
 ## Security & Privacy
-See [SECURITY.md](./SECURITY.md). Offline tools never touch the network; live runs require explicit `EVERYINFRA_API_KEY` and enforce `max_budget_usd` before spending. Get a pay-as-you-go key (`$0` monthly floor, failed rows `$0`): [everyinfra.com/en/signup](https://everyinfra.com/en/signup?ref=d2-aivis-a-b1).
+See [SECURITY.md](./SECURITY.md). Offline tools never touch the network; live runs require explicit `EVERYINFRA_API_KEY` and enforce `max_budget_usd` before spending. Get a pay-as-you-go key (`$0` monthly floor, failed rows `$0`): [everyinfra.com/en/ai-answers-api](https://everyinfra.com/en/ai-answers-api?ref=d2-aivis-a-b1).
 
 ## License
 MIT
