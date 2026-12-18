@@ -11,13 +11,13 @@ Use this skill whenever the user asks to:
 - Discover **exact citation URLs** (third-party listicles, directories, Reddit/GitHub/Dev.to threads vs competitor official pages) driving AI recommendations
 - Build a prioritized **Top-3 Outreach Hit List** to close GEO citation gaps without paying `$189–$499/mo` SaaS subscriptions or `$0.195` per 40-row audit
 
-## Quick Install (MCP + CLI)
+## Quick Install (Agent Skill + MCP + CLI)
 
 ```bash
-# Node.js (zero install)
-npx -y ai-visibility-geo-audit mcp
+# One-line Agent Skill install (Claude Code, Cursor, Cline, Codex, OpenClaw)
+npx skills add open-data-benchmarks/ai-visibility-geo-audit
 
-# Python (zero install)
+# Python MCP / CLI (zero install via PyPI / uvx)
 uvx ai-visibility-geo-audit mcp
 ```
 

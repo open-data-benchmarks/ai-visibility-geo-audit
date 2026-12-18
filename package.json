@@ -12,6 +12,7 @@
     "bin/",
     "src/",
     "assets/",
+    "glama.json",
     "SKILL.md",
     "README.md",
     "README.zh-CN.md",

@@ -1,8 +1,8 @@
 # ai-visibility-geo-audit（开源 6 引擎 AI 可见度与 GEO 审计 MCP / CLI / Skill）
 
 [![Glama MCP Server](https://glama.ai/mcp/servers/open-data-benchmarks/ai-visibility-geo-audit/badge)](https://glama.ai/mcp/servers/open-data-benchmarks/ai-visibility-geo-audit)
-[![npm version](https://img.shields.io/npm/v/ai-visibility-geo-audit)](https://www.npmjs.com/package/ai-visibility-geo-audit)
 [![PyPI version](https://img.shields.io/pypi/v/ai-visibility-geo-audit)](https://pypi.org/project/ai-visibility-geo-audit/)
+[![Agent Skill](https://img.shields.io/badge/Agent%20Skill-npx%20skills%20add-38BDF8.svg)](#快速接入)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
 
 [English README](./README.md) · [Claude Code / Agent Skill (`SKILL.md`)](./SKILL.md)
@@ -28,14 +28,17 @@
 ## 快速接入
 
 ```bash
-# Claude Code 一键接入 MCP
-claude mcp add ai-visibility-geo-audit -- npx -y ai-visibility-geo-audit mcp
+# Claude Code / Cursor / Cline / Codex 一键安装 Agent Skill
+npx skills add open-data-benchmarks/ai-visibility-geo-audit
+
+# Claude Code 一键接入 MCP（PyPI / uvx 零安装）
+claude mcp add ai-visibility-geo-audit -- uvx ai-visibility-geo-audit mcp
 
 # 零密钥离线生成 30 题买家意图矩阵与 6 引擎 USD 报价
-npx -y ai-visibility-geo-audit prompts --brand "AcmeData" --category "web scraping API" --competitors "Apify,Bright Data" --count 30 --pretty
+uvx ai-visibility-geo-audit prompts --brand "AcmeData" --category "web scraping API" --competitors "Apify,Bright Data" --count 30 --pretty
 
 # 零密钥对比 Glasser.ai 与月费 GEO SaaS 成本
-npx -y ai-visibility-geo-audit tco --prompts 30 --runs 4 --engines 6 --pretty
+uvx ai-visibility-geo-audit tco --prompts 30 --runs 4 --engines 6 --pretty
 ```
 
 ## 架构与数据流

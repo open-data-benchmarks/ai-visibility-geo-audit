@@ -1,8 +1,8 @@
 # ai-visibility-geo-audit
 
 [![Glama MCP Server](https://glama.ai/mcp/servers/open-data-benchmarks/ai-visibility-geo-audit/badge)](https://glama.ai/mcp/servers/open-data-benchmarks/ai-visibility-geo-audit)
-[![npm version](https://img.shields.io/npm/v/ai-visibility-geo-audit)](https://www.npmjs.com/package/ai-visibility-geo-audit)
 [![PyPI version](https://img.shields.io/pypi/v/ai-visibility-geo-audit)](https://pypi.org/project/ai-visibility-geo-audit/)
+[![Agent Skill](https://img.shields.io/badge/Agent%20Skill-npx%20skills%20add-38BDF8.svg)](#2-one-line-agent-skill-claude-code--cursor--cline--codex--openclaw)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
 
 [中文文档](./README.zh-CN.md) · [Claude Code / Agent Skill (`SKILL.md`)](./SKILL.md)
@@ -29,18 +29,21 @@
 
 ## Quick Install (MCP · CLI · Claude Code Skill)
 
-### 1. Claude Code / Cursor / Cline / Windsurf (MCP Server)
+### 1. Claude Code / Cursor / Cline / Windsurf (MCP Server via `uvx`)
 ```bash
-# Claude Code (1-line install)
-claude mcp add ai-visibility-geo-audit -- npx -y ai-visibility-geo-audit mcp
+# Claude Code (1-line zero-install via uvx / PyPI)
+claude mcp add ai-visibility-geo-audit -- uvx ai-visibility-geo-audit mcp
+
+# Codex CLI
+codex mcp add ai-visibility-geo-audit -- uvx ai-visibility-geo-audit mcp
 ```
 
 ```json
 {
   "mcpServers": {
     "ai-visibility-geo-audit": {
-      "command": "npx",
-      "args": ["-y", "ai-visibility-geo-audit", "mcp"],
+      "command": "uvx",
+      "args": ["ai-visibility-geo-audit", "mcp"],
       "env": {
         "EVERYINFRA_API_KEY": "optional_only_for_live_6_engine_runs"
       }
@@ -49,22 +52,25 @@ claude mcp add ai-visibility-geo-audit -- npx -y ai-visibility-geo-audit mcp
 }
 ```
 
-### 2. Claude Code / Agent Skill (`SKILL.md`)
-Copy [`SKILL.md`](./SKILL.md) into `~/.claude/skills/ai-visibility-geo-audit/SKILL.md` to trigger `/ai-visibility-geo-audit` directly inside your coding agent.
+### 2. One-Line Agent Skill (Claude Code / Cursor / Cline / Codex / OpenClaw)
+```bash
+npx skills add open-data-benchmarks/ai-visibility-geo-audit
+```
+Or copy [`SKILL.md`](./SKILL.md) directly into `~/.claude/skills/ai-visibility-geo-audit/SKILL.md` to trigger `/ai-visibility-geo-audit`.
 
-### 3. CLI (`npx` or `uvx`)
+### 3. CLI (`uvx` / `pip` or local Node.js)
 ```bash
 # 100% offline, zero API key: generate 30 buyer-intent prompts + exact 6-engine USD estimate
-npx -y ai-visibility-geo-audit prompts --brand "AcmeData" --category "web scraping API" --competitors "Apify,Bright Data" --count 30 --pretty
+uvx ai-visibility-geo-audit prompts --brand "AcmeData" --category "web scraping API" --competitors "Apify,Bright Data" --count 30 --pretty
 
 # 100% offline: compare USD TCO vs Glasser.ai ($0.05 vs $0.195) and $189-$499/mo GEO SaaS
-npx -y ai-visibility-geo-audit tco --prompts 30 --runs 4 --engines 6 --pretty
+uvx ai-visibility-geo-audit tco --prompts 30 --runs 4 --engines 6 --pretty
 
 # 100% offline: score any saved AI answers JSON (Named vs Named-First + Citation Leaderboard + Top-3 Hit List)
-npx -y ai-visibility-geo-audit score --input ./responses.json --brand "AcmeData" --brand-domains "acmedata.dev" --competitors "Apify:apify.com,Bright Data:brightdata.com" --pretty
+uvx ai-visibility-geo-audit score --input ./responses.json --brand "AcmeData" --brand-domains "acmedata.dev" --competitors "Apify:apify.com,Bright Data:brightdata.com" --pretty
 
 # Live 6-engine audit (auto-chunks <=100 rows/job + Idempotency-Key + hard max_budget_usd cap)
-EVERYINFRA_API_KEY=your_key npx -y ai-visibility-geo-audit audit --brand "AcmeData" --category "web scraping API" --competitors "Apify:apify.com,Bright Data:brightdata.com" --count 30 --max-budget 0.50 --markdown
+EVERYINFRA_API_KEY=your_key uvx ai-visibility-geo-audit audit --brand "AcmeData" --category "web scraping API" --competitors "Apify:apify.com,Bright Data:brightdata.com" --count 30 --max-budget 0.50 --markdown
 ```
 
 ## Try Asking Your AI Agent (Zero Config)
