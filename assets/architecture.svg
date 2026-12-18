@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="390" viewBox="0 0 960 390">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38BDF8"/>
+    </marker>
+  </defs>
+  <rect width="960" height="390" rx="12" fill="#0D1117"/>
+  <rect x="1" y="1" width="958" height="388" rx="11" fill="none" stroke="#30363D" stroke-width="1.5"/>
+  <text x="28" y="34" font-family="-apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="16" font-weight="700" fill="#F0F6FC">AI Visibility &amp; GEO Audit — 6-Engine Architecture</text>
+  <text x="28" y="54" font-family="SF Mono, Menlo, Consolas, monospace" font-size="12" fill="#8B949E">open-data-benchmarks/ai-visibility-geo-audit  ·  MCP + CLI + Agent SKILL.md</text>
+  <rect x="706" y="18" width="226" height="26" rx="13" fill="#161B22" stroke="#3FB950" stroke-opacity="0.6" stroke-width="1"/>
+  <text x="819" y="35" text-anchor="middle" font-family="SF Mono, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#3FB950">$0.05 vs $0.195 · 3.9x Cheaper</text>
+  <line x1="28" y1="68" x2="932" y2="68" stroke="#21262D" stroke-width="1"/>
+
+  <rect x="28" y="84" width="234" height="262" rx="10" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+  <text x="44" y="108" font-family="-apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#E6EDF3">1. Agent / CLI Entry</text>
+  <rect x="44" y="122" width="202" height="44" rx="6" fill="#0D1117" stroke="#30363D"/>
+  <text x="56" y="140" font-family="SF Mono, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#E6EDF3">Claude Code SKILL.md</text>
+  <text x="56" y="156" font-family="-apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#8B949E">/ai-visibility-geo-audit</text>
+  <rect x="44" y="178" width="202" height="44" rx="6" fill="#0D1117" stroke="#30363D"/>
+  <text x="56" y="196" font-family="SF Mono, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#E6EDF3">MCP Server + CLI</text>
+  <text x="56" y="212" font-family="-apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#8B949E">npx / uvx · --pretty / --md</text>
+  <rect x="44" y="234" width="202" height="44" rx="6" fill="#0D1117" stroke="#30363D"/>
+  <text x="56" y="252" font-family="SF Mono, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#38BDF8">Brand + 30 Prompts</text>
+  <text x="56" y="268" font-family="-apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#8B949E">5-stage buyer intent matrix</text>
+  <text x="44" y="330" font-family="SF Mono, Menlo, Consolas, monospace" font-size="10.5" fill="#3FB950">✓ Offline tools need $0 key</text>
+
+  <line x1="264" y1="215" x2="310" y2="215" stroke="#38BDF8" stroke-width="2" marker-end="url(#arr)"/>
+
+  <rect x="316" y="84" width="328" height="262" rx="10" fill="#161B22" stroke="#38BDF8" stroke-opacity="0.7" stroke-width="1.5"/>
+  <text x="332" y="104" font-family="-apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#F0F6FC">2. Core Engine (4 Grade-A Tools)</text>
+  <rect x="332" y="112" width="296" height="46" rx="7" fill="#0D1117" stroke="#38BDF8" stroke-opacity="0.45"/>
+  <text x="346" y="131" font-family="SF Mono, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#38BDF8">generate_geo_prompt_matrix</text>
+  <text x="346" y="148" font-family="-apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#8B949E">30 buyer prompts + exact 6-engine USD cost</text>
+  <rect x="332" y="168" width="296" height="46" rx="7" fill="#0D1117" stroke="#38BDF8" stroke-opacity="0.45"/>
+  <text x="346" y="187" font-family="SF Mono, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#38BDF8">run_ai_visibility_audit</text>
+  <text x="346" y="204" font-family="-apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#8B949E">6 engines · auto-chunk &lt;=100 · budget cap</text>
+  <rect x="332" y="224" width="296" height="46" rx="7" fill="#0D1117" stroke="#38BDF8" stroke-opacity="0.45"/>
+  <text x="346" y="243" font-family="SF Mono, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#38BDF8">score_ai_visibility_responses</text>
+  <text x="346" y="260" font-family="-apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#8B949E">Named vs #1 + Citation URL split + Hit List</text>
+  <rect x="332" y="280" width="296" height="46" rx="7" fill="#0D1117" stroke="#38BDF8" stroke-opacity="0.45"/>
+  <text x="346" y="299" font-family="SF Mono, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#38BDF8">compare_geo_audit_tco</text>
+  <text x="346" y="316" font-family="-apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#8B949E">$0.05 vs Glasser $0.195 &amp; $189-$499 SaaS</text>
+
+  <line x1="646" y1="215" x2="692" y2="215" stroke="#38BDF8" stroke-width="2" marker-end="url(#arr)"/>
+
+  <rect x="698" y="84" width="234" height="262" rx="10" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+  <text x="714" y="108" font-family="-apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#E6EDF3">3. GEO Audit Deliverables</text>
+  <rect x="714" y="122" width="202" height="58" rx="6" fill="#0D1117" stroke="#3FB950" stroke-opacity="0.5"/>
+  <text x="726" y="140" font-family="SF Mono, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#3FB950">Named vs Named-First</text>
+  <text x="726" y="156" font-family="-apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#C9D1D9">0-100 Score + Per-Engine</text>
+  <text x="726" y="170" font-family="-apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#8B949E">Competitor beat-brand count</text>
+  <rect x="714" y="192" width="202" height="58" rx="6" fill="#0D1117" stroke="#38BDF8" stroke-opacity="0.5"/>
+  <text x="726" y="210" font-family="SF Mono, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#38BDF8">Citation Leaderboard</text>
+  <text x="726" y="226" font-family="-apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#C9D1D9">Third-Party vs Competitor</text>
+  <text x="726" y="240" font-family="-apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#8B949E">Deep URLs (4 full engines)</text>
+  <rect x="714" y="262" width="202" height="68" rx="6" fill="#0D1117" stroke="#F0883E" stroke-opacity="0.5"/>
+  <text x="726" y="280" font-family="SF Mono, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#F0883E">Free Top-3 Hit List</text>
+  <text x="726" y="296" font-family="-apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#C9D1D9">Missing listicle targets</text>
+  <text x="726" y="311" font-family="-apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#8B949E">$0.225/180 rows · $0 fail</text>
+
+  <text x="28" y="372" font-family="SF Mono, Menlo, Consolas, monospace" font-size="11" fill="#8B949E">ChatGPT · Perplexity · Gemini · Google AI Overview · Google AI Mode · Copilot  |  Glama Grade-A</text>
+</svg>

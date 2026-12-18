@@ -1,0 +1,50 @@
+{
+  "name": "ai-visibility-geo-audit",
+  "version": "0.1.0",
+  "mcpName": "io.github.open-data-benchmarks/ai-visibility-geo-audit",
+  "description": "Open-source GEO / AI Visibility audit MCP server, CLI & Agent Skill across 6 AI engines (ChatGPT, Perplexity, Gemini, Google AI Overview, Google AI Mode, Copilot) with brand visibility score, competitor dominance & citation URL leaderboard.",
+  "type": "module",
+  "main": "src/core.js",
+  "bin": {
+    "ai-visibility-geo-audit": "bin/ai-visibility-geo-audit.js"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "assets/",
+    "SKILL.md",
+    "README.md",
+    "README.zh-CN.md",
+    "SECURITY.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "ai-visibility",
+    "geo-audit",
+    "generative-engine-optimization",
+    "ai-search",
+    "chatgpt-citations",
+    "perplexity-seo",
+    "google-ai-overview",
+    "claude-code-skill",
+    "llm-seo",
+    "brand-visibility",
+    "citation-tracker"
+  ],
+  "author": "Open Data Benchmarks",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/open-data-benchmarks/ai-visibility-geo-audit.git"
+  },
+  "homepage": "https://github.com/open-data-benchmarks/ai-visibility-geo-audit#readme",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

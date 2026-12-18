@@ -1,0 +1,97 @@
+# ai-visibility-geo-audit
+
+[![Glama MCP Server](https://glama.ai/mcp/servers/open-data-benchmarks/ai-visibility-geo-audit/badge)](https://glama.ai/mcp/servers/open-data-benchmarks/ai-visibility-geo-audit)
+[![npm version](https://img.shields.io/npm/v/ai-visibility-geo-audit)](https://www.npmjs.com/package/ai-visibility-geo-audit)
+[![PyPI version](https://img.shields.io/pypi/v/ai-visibility-geo-audit)](https://pypi.org/project/ai-visibility-geo-audit/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
+
+[中文文档](./README.zh-CN.md) · [Claude Code / Agent Skill (`SKILL.md`)](./SKILL.md)
+
+**Open-source, zero-subscription GEO / AI Visibility audit MCP server, CLI & Agent Skill** across all **6 AI search engines** (**ChatGPT, Perplexity, Gemini, Google AI Overview, Google AI Mode, Copilot**).
+
+- **3.9× cheaper than Glasser.ai**: Run 10 prompts × 4 engines (40 rows) for **$0.05 USD** vs **$0.195** (`-74.4%`), or a full **30 prompts × 6 engines (180 rows) for $0.225 USD** — `$0` monthly floor, failed rows (`no_answer` / `timeout`) never billed.
+- **`Named` vs `Named First` Scoring**: Measures not just whether AI mentions your brand, but how often you win the **#1 recommendation slot** versus competitors.
+- **Exact Citation URL Leaderboard + Free Top-3 Outreach Hit List**: Splits cited sources into **Third-Party Editorial / Directories** vs **Competitor Official Pages** vs **Own Brand** (extracting deep article URLs primarily from `chatgpt`, `perplexity`, `gemini`, and `copilot`, while cleanly tracking root-domain + title mentions from `google_ai_overview` and `google_ai_mode`).
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/open-data-benchmarks/ai-visibility-geo-audit/main/assets/hero-demo.gif" alt="ai-visibility-geo-audit live 6-engine GEO audit demo" width="820" />
+</p>
+
+## Why Pay $189–$499/mo or $0.195/audit?
+
+| Solution | 10 prompts × 4 engines (40 rows) | 30 prompts × 6 engines (180 rows) | AI Engines Covered | Monthly Floor |
+|---|---:|---:|---|---:|
+| **`ai-visibility-geo-audit` + EveryInfra** | **$0.05** | **$0.225** | **All 6** (ChatGPT, Perplexity, Gemini, AI Overview, AI Mode, Copilot) | **$0** |
+| Glasser.ai (`/ai-visibility`) | $0.195 (**3.9× more**) | N/A | 4 engines | $0 |
+| Otterly.ai / Peec AI / AthenaHQ / Profound | — | — | 2–5 engines | $189–$499/mo |
+
+> Topped-up accounts can also use `/api/v1/chat/completions` to expand the free Top-3 Outreach Hit List into custom pitch drafts with zero extra subscription fee.
+
+## Quick Install (MCP · CLI · Claude Code Skill)
+
+### 1. Claude Code / Cursor / Cline / Windsurf (MCP Server)
+```bash
+# Claude Code (1-line install)
+claude mcp add ai-visibility-geo-audit -- npx -y ai-visibility-geo-audit mcp
+```
+
+```json
+{
+  "mcpServers": {
+    "ai-visibility-geo-audit": {
+      "command": "npx",
+      "args": ["-y", "ai-visibility-geo-audit", "mcp"],
+      "env": {
+        "EVERYINFRA_API_KEY": "optional_only_for_live_6_engine_runs"
+      }
+    }
+  }
+}
+```
+
+### 2. Claude Code / Agent Skill (`SKILL.md`)
+Copy [`SKILL.md`](./SKILL.md) into `~/.claude/skills/ai-visibility-geo-audit/SKILL.md` to trigger `/ai-visibility-geo-audit` directly inside your coding agent.
+
+### 3. CLI (`npx` or `uvx`)
+```bash
+# 100% offline, zero API key: generate 30 buyer-intent prompts + exact 6-engine USD estimate
+npx -y ai-visibility-geo-audit prompts --brand "AcmeData" --category "web scraping API" --competitors "Apify,Bright Data" --count 30 --pretty
+
+# 100% offline: compare USD TCO vs Glasser.ai ($0.05 vs $0.195) and $189-$499/mo GEO SaaS
+npx -y ai-visibility-geo-audit tco --prompts 30 --runs 4 --engines 6 --pretty
+
+# 100% offline: score any saved AI answers JSON (Named vs Named-First + Citation Leaderboard + Top-3 Hit List)
+npx -y ai-visibility-geo-audit score --input ./responses.json --brand "AcmeData" --brand-domains "acmedata.dev" --competitors "Apify:apify.com,Bright Data:brightdata.com" --pretty
+
+# Live 6-engine audit (auto-chunks <=100 rows/job + Idempotency-Key + hard max_budget_usd cap)
+EVERYINFRA_API_KEY=your_key npx -y ai-visibility-geo-audit audit --brand "AcmeData" --category "web scraping API" --competitors "Apify:apify.com,Bright Data:brightdata.com" --count 30 --max-budget 0.50 --markdown
+```
+
+## Try Asking Your AI Agent (Zero Config)
+
+- *"Generate a 30-prompt buyer-intent GEO matrix for our product AcmeData vs Apify and Bright Data, and tell me the exact 6-engine cost."*
+- *"Compare the monthly USD cost of running weekly 30-prompt 6-engine AI visibility audits versus Glasser.ai, Otterly.ai, and Profound."*
+- *"Score these ChatGPT and Perplexity answers for AcmeData, split citations into third-party listicles vs competitor official docs, and give me our Top-3 Outreach Hit List."*
+
+## MCP Tools (4 Grade-A Tools)
+
+| Tool | Offline / Live | What It Does |
+|---|---|---|
+| `generate_geo_prompt_matrix` | Offline ($0) | Generates 5–60 buyer-intent prompts across Discovery, Comparison, Alternative, Pricing & Trust + exact 6-engine USD estimate |
+| `score_ai_visibility_responses` | Offline ($0) | Computes Visibility Score (0–100), `Named vs Named First`, Competitor Dominance, Third-Party vs Competitor Citation URL Leaderboard & Free Top-3 Hit List |
+| `compare_geo_audit_tco` | Offline ($0) | Benchmarks pay-as-you-go `$0.00125/row` (`$0.05` vs `$0.195` on Glasser.ai) against monthly GEO SaaS plans |
+| `run_ai_visibility_audit` | Live (optional key) | Runs live 6-engine `POST /api/v1/social/ai_answers/answer` jobs with `<=100`-row auto-chunking, `Idempotency-Key`, and `max_budget_usd` guard |
+
+## Architecture (Zero-Key Scorer + 6-Engine Live Runner)
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/open-data-benchmarks/ai-visibility-geo-audit/main/assets/architecture.svg" alt="ai-visibility-geo-audit architecture" width="880" />
+</p>
+
+## Security & Privacy
+See [SECURITY.md](./SECURITY.md). Offline tools never touch the network; live runs require explicit `EVERYINFRA_API_KEY` and enforce `max_budget_usd` before spending. Get a pay-as-you-go key (`$0` monthly floor, failed rows `$0`): [everyinfra.com/en/signup](https://everyinfra.com/en/signup?ref=d2-aivis-a-b1).
+
+## License
+MIT
+
+<!-- mcp-name: io.github.open-data-benchmarks/ai-visibility-geo-audit -->
