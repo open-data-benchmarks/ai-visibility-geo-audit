@@ -3,9 +3,10 @@
 [![Glama MCP Server](https://glama.ai/mcp/servers/open-data-benchmarks/ai-visibility-geo-audit/badge)](https://glama.ai/mcp/servers/open-data-benchmarks/ai-visibility-geo-audit)
 [![PyPI version](https://img.shields.io/pypi/v/ai-visibility-geo-audit)](https://pypi.org/project/ai-visibility-geo-audit/)
 [![Agent Skill](https://img.shields.io/badge/Agent%20Skill-npx%20skills%20add-38BDF8.svg)](#快速接入)
+[![CI](https://github.com/open-data-benchmarks/ai-visibility-geo-audit/actions/workflows/ci.yml/badge.svg)](https://github.com/open-data-benchmarks/ai-visibility-geo-audit/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
 
-[English README](./README.md) · [Claude Code / Agent Skill (`SKILL.md`)](./SKILL.md)
+[English](./README.md) · **中文** · [日本語](./README.ja.md) · [Русский](./README.ru.md) · [Español](./README.es.md) · [Agent Skill (`SKILL.md`)](./SKILL.md)
 
 开源零月费 **GEO / AI 搜索可见度审计工具**，同时提供 **MCP Server + CLI + Agent Skill (`SKILL.md`)**，覆盖全部 **6 大 AI 引擎**（ChatGPT、Perplexity、Gemini、Google AI Overview、Google AI Mode、Copilot）。
 
