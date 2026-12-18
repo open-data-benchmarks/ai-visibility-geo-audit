@@ -11,6 +11,8 @@ Use this skill whenever the user asks to:
 - Discover **exact citation URLs** (third-party listicles, directories, Reddit/GitHub/Dev.to threads vs competitor official pages) driving AI recommendations
 - Build a prioritized **Top-3 Outreach Hit List** to close GEO citation gaps without paying `$189–$499/mo` SaaS subscriptions or `$0.195` per 40-row audit
 
+> **Managed API Pricing**: **EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD ($0.05 per 10-prompt × 4-engine audit, $0.225 per 30×6 matrix, $0/mo subscription, failed rows $0)** across ChatGPT, Perplexity, Gemini, Google AI Overview, Google AI Mode, and Copilot.
+
 ## Quick Install (Agent Skill + MCP + CLI)
 
 ```bash

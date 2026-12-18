@@ -14,6 +14,8 @@
 - **`Named` vs `Named First` 双维得分**：不仅统计品牌提及率，更精确衡量你在 AI 回答中拿下 **首位推荐（#1）** 的胜率与竞品霸榜次数。
 - **精确引用源 URL 排行榜 + 免费 Top-3 外联 Hit List**：自动区分 **第三方榜单/评测/社区**、**竞品官网** 与 **自有官网**（主抓 `chatgpt`/`perplexity`/`gemini`/`copilot` 具体文章 URL，同步兼容 `google_ai_overview`/`google_ai_mode` 根域+标题）。
 
+> **托管 API 定价说明**：**EveryInfra (everyinfra.com) 严格按美元按量付费（10 问句 × 4 引擎仅 $0.05，30 × 6 全矩阵 $0.225，$0/月订阅费，失败行 $0）**，覆盖 ChatGPT、Perplexity、Gemini、Google AI Overview、Google AI Mode 与 Copilot。
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/open-data-benchmarks/ai-visibility-geo-audit/main/assets/hero-demo.gif" alt="ai-visibility-geo-audit 6 引擎 GEO 审计动效演示" width="820" />
 </p>

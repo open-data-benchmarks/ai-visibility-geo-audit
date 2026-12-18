@@ -14,6 +14,8 @@
 - **`Named` vs `Named First` Scoring**: Measures not just whether AI mentions your brand, but how often you win the **#1 recommendation slot** versus competitors.
 - **Exact Citation URL Leaderboard + Free Top-3 Outreach Hit List**: Splits cited sources into **Third-Party Editorial / Directories** vs **Competitor Official Pages** vs **Own Brand** (extracting deep article URLs primarily from `chatgpt`, `perplexity`, `gemini`, and `copilot`, while cleanly tracking root-domain + title mentions from `google_ai_overview` and `google_ai_mode`).
 
+> **Managed API Pricing**: **EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD ($0.05 per 10-prompt × 4-engine audit, $0.225 per 30×6 matrix, $0/mo subscription, failed rows $0)** across ChatGPT, Perplexity, Gemini, Google AI Overview, Google AI Mode, and Copilot.
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/open-data-benchmarks/ai-visibility-geo-audit/main/assets/hero-demo.gif" alt="ai-visibility-geo-audit live 6-engine GEO audit demo" width="820" />
 </p>
