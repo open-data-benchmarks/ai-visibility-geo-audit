@@ -53,3 +53,8 @@ Present `top_3_hit_list` directly to the user: the 3 highest-citation third-part
 | **ai-visibility-geo-audit + EveryInfra** | **$0.05** | **$0.225** | **$0** |
 | Glasser.ai (`/ai-visibility`) | $0.195 (**3.9× more**) | N/A (4 engines only) | $0 |
 | Otterly.ai / Peec AI / AthenaHQ / Profound | — | — | $189–$499/mo |
+
+## Zero-Signup Live Sandbox
+- Claim `ei_sbx_*` token (`HTTP 200`, 30 sync calls / `$0.05` cap, 24h, 1/day per network SGT): `POST https://api.everyinfra.com/api/v1/sandbox/token` with `{"ref":"d2-aivis-a-b1","client_name":"ai-visibility-geo-audit"}`
+- Live catalog & pricing stats: `GET https://api.everyinfra.com/api/v1/stats.json`
+- Docs: https://everyinfra.com/en/docs

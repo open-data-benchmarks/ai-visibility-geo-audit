@@ -91,6 +91,29 @@ EVERYINFRA_API_KEY=your_key uvx ai-visibility-geo-audit audit --brand "AcmeData"
 | `compare_geo_audit_tco` | Offline ($0) | Benchmarks pay-as-you-go `$0.00125/row` (`$0.05` vs `$0.195` on Glasser.ai) against monthly GEO SaaS plans |
 | `run_ai_visibility_audit` | Live (optional key) | Runs live 6-engine `POST /api/v1/social/ai_answers/answer` jobs with `<=100`-row auto-chunking, `Idempotency-Key`, and `max_budget_usd` guard |
 
+## Zero-Signup Live Sandbox (30 Free Calls · No Credit Card)
+
+Test EveryInfra's live data API directly from your terminal or AI agent without signing up first (`HTTP 200`, `30` sync calls or `$0.05` USD max, `24h` TTL, `1` token/day per network SGT, sync single-target endpoints `<= $0.006/call`):
+> Note: Sandbox tokens cover synchronous single-target data endpoints priced `<= $0.006/call` (6-engine `ai_answers` uses a standard pay-as-you-go API key at `$0.05` per 40 rows).
+
+```bash
+# 1. Claim a zero-signup sandbox token (returns HTTP 200 with ei_sbx_... Bearer token)
+SBX_TOKEN=$(curl -sS -X POST https://api.everyinfra.com/api/v1/sandbox/token \
+  -H "Content-Type: application/json" \
+  -d '{"ref":"d2-aivis-a-b1","client_name":"ai-visibility-geo-audit"}' | node -e "console.log(JSON.parse(require('fs').readFileSync(0,'utf8')).token || '')")
+
+# 2. Run a live structured data call immediately ($0 signup, $0 card)
+curl -sS -X POST https://api.everyinfra.com/api/v1/social \
+  -H "Authorization: Bearer $SBX_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{"platform":"youtube","action":"transcript","params":{"url":"https://www.youtube.com/watch?v=dQw4w9WgXcQ"}}'
+
+# 3. Inspect live platform/capability counts & USD tiers (no auth)
+curl -sS https://api.everyinfra.com/api/v1/stats.json
+```
+
+- Full API Docs: [everyinfra.com/en/docs](https://everyinfra.com/en/docs) · Vertical Pricing: [https://everyinfra.com/en/ai-answers-api?ref=d2-aivis-a-b1](https://everyinfra.com/en/ai-answers-api?ref=d2-aivis-a-b1)
+
 ## Architecture (Zero-Key Scorer + 6-Engine Live Runner)
 
 <p align="center">
