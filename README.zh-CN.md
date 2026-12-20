@@ -8,6 +8,10 @@
 
 [English](./README.md) · **中文** · [日本語](./README.ja.md) · [Русский](./README.ru.md) · [Español](./README.es.md) · [Agent Skill (`SKILL.md`)](./SKILL.md)
 
+
+<!-- direct-app-cta -->
+> **1-Click 获取 API Key（`$0` 月租 · 失败请求 `$0` · 美元按量计费）**：[**打开控制台 `/app`**](https://everyinfra.com/app?ref=d2-aivis-zh-b1) · 或免注册领 **30 次 / 5 US cents** 沙盒令牌（`POST /api/v1/sandbox/token`） · [API 文档](https://everyinfra.com/en/docs?ref=d2-aivis-zh-b1)
+
 开源零月费 **GEO / AI 搜索可见度审计工具**，同时提供 **MCP Server + CLI + Agent Skill (`SKILL.md`)**，覆盖全部 **6 大 AI 引擎**（ChatGPT、Perplexity、Gemini、Google AI Overview、Google AI Mode、Copilot）。
 
 - **比 Glasser.ai 便宜 3.9 倍（省 74.4%）**：同款 10 题 × 4 引擎（40 行）仅 **$0.05 USD**（Glasser.ai 收 **$0.195**）；跑满 **30 题 × 6 引擎（180 行）仅 $0.225 USD**，零月费保底，未作答/超时行 `$0` 计费。

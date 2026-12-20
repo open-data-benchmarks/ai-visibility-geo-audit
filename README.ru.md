@@ -7,6 +7,10 @@
 
 [English](./README.md) · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · **Русский** · [Español](./README.es.md) · [Agent Skill (`SKILL.md`)](./SKILL.md)
 
+
+<!-- direct-app-cta -->
+> **Получить API-ключ в 1 клик (`$0/мес`, ошибки `$0`, оплата в USD за успешные вызовы)**: **[Открыть `/app`](https://everyinfra.com/app?ref=d2-aivis-ru-b1)** · Или бесплатная песочница без регистрации (**30 вызовов / 5 US cents**, `POST /api/v1/sandbox/token`) · [Документация API](https://everyinfra.com/en/docs?ref=d2-aivis-ru-b1)
+
 > **Open-source MCP-сервер, CLI и Agent Skill для GEO / AI Visibility аудита по 6 ИИ-движкам без подписки ($0/мес)**
 
 Проверяет видимость бренда сразу в **6 ИИ-поисковиках (ChatGPT, Perplexity, Gemini, Google AI Overview, Google AI Mode, Copilot)**: 10 промптов × 4 движка (40 строк) стоят **$0.05 USD** вместо $0.195 у Glasser.ai (**в 3.9× дешевле, -74.4%**), а полный аудит 30×6 (180 строк) — **$0.225 USD**. Считает `Named` vs `Named First`, разделяет цитаты на сторонние рейтинги и сайты конкурентов, и выдаёт бесплатный Top-3 Outreach Hit List.
