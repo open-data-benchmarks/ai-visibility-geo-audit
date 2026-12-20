@@ -104,7 +104,7 @@ def build_remediation(arm: str = "a", reason: str = "live_6_engine_execution") -
         "endpoint": f"POST {DEFAULT_API_BASE}/api/v1/social/ai_answers/answer",
         "poll_endpoint": f"GET {DEFAULT_API_BASE}/api/v1/jobs/{{job_id}}",
         "docs_url": f"https://everyinfra.com/en/docs?ref={chosen['ref']}",
-        "signup_url": f"https://everyinfra.com/en/ai-answers-api?ref={chosen['ref']}",
+        "signup_url": f"https://everyinfra.com/app?ref={chosen['ref']}",
         "summary": chosen["pitch"],
     }
 
