@@ -7,6 +7,10 @@
 
 [English](./README.md) · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · **Español** · [Agent Skill (`SKILL.md`)](./SKILL.md)
 
+
+<!-- direct-app-cta -->
+> **Obtén tu API Key en 1 clic (`$0/mes`, llamadas fallidas `$0`, pago por uso en USD)**: **[Abrir `/app`](https://everyinfra.com/app?ref=d2-aivis-es-b1)** · O prueba sin registro con **30 llamadas / 5 US cents** (`POST /api/v1/sandbox/token`) · [Documentación API](https://everyinfra.com/en/docs?ref=d2-aivis-es-b1)
+
 > **Servidor MCP, CLI y Agent Skill open-source para auditoría GEO / AI Visibility en 6 motores IA sin suscripción ($0/mes)**
 
 Audita menciones y citas de tu marca en los **6 motores de búsqueda IA (ChatGPT, Perplexity, Gemini, Google AI Overview, Google AI Mode y Copilot)**: 10 prompts × 4 motores (40 filas) por **$0.05 USD** frente a $0.195 en Glasser.ai (**3.9× más barato, -74.4%**), o 30×6 (180 filas) por **$0.225 USD**. Incluye puntaje `Named` vs `Named First`, ranking exacto de URLs citadas y Top-3 Outreach Hit List gratuito.

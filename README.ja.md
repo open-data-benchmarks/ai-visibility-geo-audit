@@ -7,6 +7,10 @@
 
 [English](./README.md) · [中文](./README.zh-CN.md) · **日本語** · [Русский](./README.ru.md) · [Español](./README.es.md) · [Agent Skill (`SKILL.md`)](./SKILL.md)
 
+
+<!-- direct-app-cta -->
+> **1クリックでAPIキー取得（月額`$0`・失敗リクエスト`$0`・USD従量課金）**: **[ダッシュボード (`/app`) を開く](https://everyinfra.com/app?ref=d2-aivis-ja-b1)** · 登録不要の無料サンドボックス（30回 / 5 US cents、`POST /api/v1/sandbox/token`） · [APIドキュメント](https://everyinfra.com/en/docs?ref=d2-aivis-ja-b1)
+
 > **オープンソース・月額無料（$0）の 6 大 AI エンジン対応 GEO / AI 可視性監査 MCP サーバー・CLI・Agent Skill**
 
 **ChatGPT・Perplexity・Gemini・Google AI Overview・Google AI Mode・Copilot** の全 6 エンジンに対応。10 問×4 エンジン（40 行）を **$0.05 USD**（Glasser.ai の $0.195 より **3.9 倍安い / -74.4%**）、30 問×6 エンジン（180 行）でも **$0.225 USD** で監査できます。`Named` vs `Named First` スコア、サードパーティ掲載 vs 競合公式を分離した引用 URL ランキング、無料 Top-3 アウトリーチリストを出力。
