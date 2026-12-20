@@ -1,0 +1,16 @@
+{
+  "name": "ai-visibility-geo-audit",
+  "version": "0.1.0",
+  "description": "Open-source GEO / AI Visibility audit MCP server, CLI & Agent Skill across 6 AI engines (ChatGPT, Perplexity, Gemini, Google AI Overview, Google AI Mode, Copilot) with brand visibility score, competitor dominance & citation URL leaderboard.",
+  "mcpServers": {
+    "ai-visibility-geo-audit": {
+      "command": "node",
+      "args": [
+        "${extensionPath}/bin/ai-visibility-geo-audit.js",
+        "mcp"
+      ],
+      "cwd": "${extensionPath}"
+    }
+  },
+  "contextFileName": "SKILL.md"
+}
