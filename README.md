@@ -8,6 +8,9 @@
 
 **English** · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · [Español](./README.es.md) · [Agent Skill (`SKILL.md`)](./SKILL.md)
 
+<!-- direct-app-cta -->
+> **Get an API key in 1 click (`$0/mo`, failed calls `$0`)**: **[Open Dashboard (`/app`)](https://everyinfra.com/app?ref=d2-aivis-app-b1)** · Or test immediately with **30 free calls / 5 US cents** zero-signup sandbox (`POST /api/v1/sandbox/token`, no card required).
+
 **Open-source, zero-subscription GEO / AI Visibility audit MCP server, CLI & Agent Skill** across all **6 AI search engines** (**ChatGPT, Perplexity, Gemini, Google AI Overview, Google AI Mode, Copilot**).
 
 - **3.9× cheaper than Glasser.ai**: Run 10 prompts × 4 engines (40 rows) for **$0.05 USD** vs **$0.195** (`-74.4%`), or a full **30 prompts × 6 engines (180 rows) for $0.225 USD** — `$0` monthly floor, failed rows (`no_answer` / `timeout`) never billed.
