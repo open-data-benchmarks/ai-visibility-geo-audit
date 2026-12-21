@@ -1,0 +1,20 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.open-data-benchmarks/ai-visibility-geo-audit",
+  "description": "Open-source GEO / AI Visibility audit MCP server, CLI & Agent Skill across 6 AI engines (ChatGPT, Pe",
+  "repository": {
+    "url": "https://github.com/open-data-benchmarks/ai-visibility-geo-audit",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "ai-visibility-geo-audit",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
