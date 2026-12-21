@@ -17,7 +17,8 @@
     "README.md",
     "README.zh-CN.md",
     "SECURITY.md",
-    "LICENSE"
+    "LICENSE",
+    "server.json"
   ],
   "scripts": {
     "test": "node --test test/*.test.js"
