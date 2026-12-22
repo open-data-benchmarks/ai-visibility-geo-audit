@@ -9,7 +9,7 @@
 
 
 <!-- direct-app-cta -->
-> **Obtén tu API Key en 1 clic (`$0/mes`, llamadas fallidas `$0`, pago por uso en USD)**: **[Abrir `/app`](https://everyinfra.com/app?ref=d2-aivis-es-b1)** · O prueba sin registro con **30 llamadas / 5 US cents** (`POST /api/v1/sandbox/token`) · [Documentación API](https://everyinfra.com/en/docs?ref=d2-aivis-es-b1)
+> **Obtén tu API Key en 1 clic (`$0/mes`, llamadas fallidas `$0`, pago por uso en USD)**: **[Abrir `/app`](https://everyinfra.com/app?ref=d2-aivis-es-b1)** · O prueba sin registro con **30 llamadas / 5 US cents** (`POST /api/v1/sandbox/token`) · [Documentación API](https://everyinfra.com/app?ref=d2-aivis-es-b1)
 
 > **Servidor MCP, CLI y Agent Skill open-source para auditoría GEO / AI Visibility en 6 motores IA sin suscripción ($0/mes)**
 
