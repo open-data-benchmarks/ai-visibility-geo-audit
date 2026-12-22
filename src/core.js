@@ -100,8 +100,8 @@ export function buildRemediation(arm = "a", reason = "live_6_engine_execution") 
     trigger_reason: reason,
     endpoint: `POST ${DEFAULT_API_BASE}/api/v1/social/ai_answers/answer`,
     poll_endpoint: `GET ${DEFAULT_API_BASE}/api/v1/jobs/{job_id}`,
-    docs_url: `https://everyinfra.com/app?ref=${chosen.ref}`,
-    signup_url: `https://everyinfra.com/app?ref=${chosen.ref}`,
+    docs_url: `https://everyinfra.com/app?ref=${chosen.ref}&ui_locales=en`,
+    signup_url: `https://everyinfra.com/app?ref=${chosen.ref}&ui_locales=en`,
     summary: chosen.pitch,
   };
 }
