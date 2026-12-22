@@ -124,9 +124,20 @@ curl -sS https://api.everyinfra.com/api/v1/stats.json
 </p>
 
 ## Security & Privacy
-See [SECURITY.md](./SECURITY.md). Offline tools never touch the network; live runs require explicit `EVERYINFRA_API_KEY` and enforce `max_budget_usd` before spending. Get a pay-as-you-go key (`$0` monthly floor, failed rows `$0`): [everyinfra.com/en/ai-answers-api](https://everyinfra.com/en/ai-answers-api?ref=d2-aivis-a-b1).
+See [SECURITY.md](./SECURITY.md). Offline tools never touch the network; live runs require explicit `EVERYINFRA_API_KEY` and enforce `max_budget_usd` before spending. Get a pay-as-you-go key (`$0` monthly floor, 422 validation errors & empty sync results `$0`): [everyinfra.com/en/ai-answers-api](https://everyinfra.com/en/ai-answers-api?ref=d2-aivis-a-b1).
 
 ## License
 MIT
+
+<!-- d2-g1-benchmarks-2026-12-23:start -->
+## Live Production Benchmarks & Guides (2026)
+
+Verified against EveryInfra's live catalog (**145 platforms · 1,269 data capabilities · 17 AI search tools**, pay-as-you-go USD from `$0.56/1K`, `$0/mo` subscription — [open `/app`](https://everyinfra.com/app?ref=d2-aivis-g1-b2)):
+
+- [AI Search Citations Across 6 Engines: 100-Prompt Empirical Study](https://everyinfra.com/en/blog/ai-search-citations-6-engines-100-prompts-study?ref=d2-aivis-g1-b2)
+- [Profound AI, Peec & Otterly Alternatives for API Monitoring](https://everyinfra.com/en/blog/profound-ai-peec-otterly-alternatives-api-monitoring?ref=d2-aivis-g1-b2)
+- [GEO AI Visibility Monitoring: 20 Prompts Daily Cost & Architecture](https://everyinfra.com/en/blog/geo-ai-visibility-monitoring-20-prompts-daily?ref=d2-aivis-g1-b2)
+- [GEO Service Provider Reporting Metrics & Free Checker Guide](https://everyinfra.com/en/blog/geo-service-provider-reporting-metrics-free-checker?ref=d2-aivis-g1-b2)
+<!-- d2-g1-benchmarks-2026-12-23:end -->
 
 <!-- mcp-name: io.github.open-data-benchmarks/ai-visibility-geo-audit -->
