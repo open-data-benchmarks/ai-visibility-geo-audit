@@ -9,7 +9,7 @@
 
 
 <!-- direct-app-cta -->
-> **Получить API-ключ в 1 клик (`$0/мес`, ошибки `$0`, оплата в USD за успешные вызовы)**: **[Открыть `/app`](https://everyinfra.com/app?ref=d2-aivis-ru-b1)** · Или бесплатная песочница без регистрации (**30 вызовов / 5 US cents**, `POST /api/v1/sandbox/token`) · [Документация API](https://everyinfra.com/app?ref=d2-aivis-ru-b1)
+> **Получить API-ключ в 1 клик (`$0/мес`, ошибки `$0`, оплата в USD за успешные вызовы)**: **[Открыть `/app`](https://everyinfra.com/app?ref=d2-aivis-ru-b1&ui_locales=en)** · Или бесплатная песочница без регистрации (**30 вызовов / 5 US cents**, `POST /api/v1/sandbox/token`) · [Документация API](https://everyinfra.com/app?ref=d2-aivis-ru-b1&ui_locales=en)
 
 > **Open-source MCP-сервер, CLI и Agent Skill для GEO / AI Visibility аудита по 6 ИИ-движкам без подписки ($0/мес)**
 
@@ -55,6 +55,6 @@ uvx ai-visibility-geo-audit tco --prompts 30 --runs 4 --engines 6 --pretty
 
 ## Безопасность, тарифы USD и лицензия
 
-Ноль внешних зависимостей, ноль сбора ключей, лицензия MIT (подробнее: [SECURITY.md](./SECURITY.md)). Машиночитаемый каталог API с оплатой в USD (145 платформ / 1,269 возможностей / 17 AI-инструментов поиска): [everyinfra.com/agents.md](https://everyinfra.com/agents.md?ref=d2-aivis-a-b1) · [Регистрация](https://everyinfra.com/en/ai-answers-api?ref=d2-aivis-a-b1).
+Ноль внешних зависимостей, ноль сбора ключей, лицензия MIT (подробнее: [SECURITY.md](./SECURITY.md)). Машиночитаемый каталог API с оплатой в USD (145 платформ / 1,274 возможностей / 17 AI-инструментов поиска): [everyinfra.com/agents.md](https://everyinfra.com/agents.md?ref=d2-aivis-a-b1) · [Регистрация](https://everyinfra.com/en/ai-answers-api?ref=d2-aivis-a-b1).
 
 <!-- mcp-name: io.github.open-data-benchmarks/ai-visibility-geo-audit -->
