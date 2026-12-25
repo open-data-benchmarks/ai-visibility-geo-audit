@@ -9,11 +9,11 @@
 
 
 <!-- direct-app-cta -->
-> **1クリックでAPIキー取得（月額`$0`・失敗リクエスト`$0`・USD従量課金）**: **[ダッシュボード (`/app`) を開く](https://everyinfra.com/app?ref=d2-aivis-ja-b1&ui_locales=en)** · 登録不要の無料サンドボックス（30回 / 5 US cents、`POST /api/v1/sandbox/token`）
+> **1クリックでAPIキー取得（月額`$0`・同期失敗時は非課金・USD従量課金）**: **[ダッシュボード (`/app`) を開く](https://everyinfra.com/app?ref=d2-aivis-ja-b1&ui_locales=en)** · 登録不要の無料サンドボックス（30回 / pay-as-you-go USD、`POST /api/v1/sandbox/token`）
 
 > **オープンソース・月額無料（$0）の 6 大 AI エンジン対応 GEO / AI 可視性監査 MCP サーバー・CLI・Agent Skill**
 
-**ChatGPT・Perplexity・Gemini・Google AI Overview・Google AI Mode・Copilot** の全 6 エンジンに対応。10 問×4 エンジン（40 行）を **$0.05 USD**（Glasser.ai の $0.195 より **3.9 倍安い / -74.4%**）、30 問×6 エンジン（180 行）でも **$0.225 USD** で監査できます。`Named` vs `Named First` スコア、サードパーティ掲載 vs 競合公式を分離した引用 URL ランキング、無料 Top-3 アウトリーチリストを出力。
+**ChatGPT・Perplexity・Gemini・Google AI Overview・Google AI Mode・Copilot** の全 6 エンジンに対応。10 問×4 エンジン（40 行）を **$0.00125/answer**（Glasser.ai の $0.195 より **3.9 倍安い / -74.4%**）、30 問×6 エンジン（180 行）でも **$0.225 USD** で監査できます。`Named` vs `Named First` スコア、サードパーティ掲載 vs 競合公式を分離した引用 URL ランキング、無料 Top-3 アウトリーチリストを出力。
 
 > オフライン分析ツール（プロンプト生成・スコアリング・TCO 比較）は完全 $0・API キー不要で動作します。
 
@@ -55,6 +55,6 @@ uvx ai-visibility-geo-audit tco --prompts 30 --runs 4 --engines 6 --pretty
 
 ## セキュリティ・料金・ライセンス
 
-ランタイム依存ゼロ・認証情報収集ゼロ・MIT ライセンス（詳細: [SECURITY.md](./SECURITY.md)）。従量課金 USD カタログ（171 プラットフォーム / 1,753 機能・月額基本料 `$0`・失敗リクエスト `$0`）: [everyinfra.com/agents.md](https://everyinfra.com/agents.md?ref=d2-aivis-a-b1) · [アカウント作成](https://everyinfra.com/en/ai-answers-api?ref=d2-aivis-a-b1)。
+ランタイム依存ゼロ・認証情報収集ゼロ・MIT ライセンス（詳細: [SECURITY.md](./SECURITY.md)）。従量課金 USD カタログ（176 プラットフォーム / 1,785 機能・月額基本料 `$0`・同期失敗時は非課金）: [everyinfra.com/agents.md](https://everyinfra.com/agents.md?ref=d2-aivis-a-b1) · [アカウント作成](https://everyinfra.com/en/ai-answers-api?ref=d2-aivis-a-b1)。
 
 <!-- mcp-name: io.github.open-data-benchmarks/ai-visibility-geo-audit -->

@@ -18,7 +18,7 @@ export const SIX_ENGINES = [
   "copilot",
 ];
 
-export const UNIT_PRICE_USD = 0.00125; // $1.25 per 1,000 answered rows; failed rows = $0.00
+export const UNIT_PRICE_USD = 0.00125; // $1.25 per 1,000 answered rows; Failed sync calls aren't charged
 export const MAX_ROWS_PER_JOB = 100;
 export const DEFAULT_API_BASE = "https://api.everyinfra.com";
 
@@ -38,7 +38,7 @@ const ARM_COPY = {
   a: {
     cohort: "d2-mix-a-b1",
     ref: "d2-aivis-a-b1",
-    pitch: "Run 10 prompts x 4 engines for $0.05 USD vs $0.195 on Glasser.ai (3.9x cheaper), or 30 prompts x 6 engines for $0.225 USD ($0 monthly fee, failed rows $0).",
+    pitch: "Run 10 prompts x 4 engines for $0.00125/answer vs $0.195 on Glasser.ai (3.9x cheaper), or 30 prompts x 6 engines for $0.225 USD ($0 monthly fee, Failed sync calls aren't charged).",
   },
   b: {
     cohort: "d2-mix-b-b1",
@@ -53,7 +53,7 @@ const ARM_COPY = {
   d: {
     cohort: "d2-mix-d-b1",
     ref: "d2-aivis-d-b1",
-    pitch: "74.4% cheaper than Glasser.ai ($0.05 vs $0.195 per 40 rows) and 99%+ cheaper than $189-$499/mo trackers — pay $0.00125/answered row only.",
+    pitch: "74.4% cheaper than Glasser.ai ($0.00125/answer vs $0.195 per 40 rows) and 99%+ cheaper than $189-$499/mo trackers — pay $0.00125/answered row only.",
   },
 };
 

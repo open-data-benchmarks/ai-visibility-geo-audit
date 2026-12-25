@@ -58,7 +58,7 @@ TOOLS = [
     {
         "name": "compare_geo_audit_tco",
         "title": "Compare GEO Audit USD TCO",
-        "description": "Compare pay-as-you-go 6-engine GEO audit USD spend ($0.05 vs $0.195 on Glasser.ai, 3.9x cheaper) versus $189-$499/mo GEO SaaS tools.",
+        "description": "Compare pay-as-you-go 6-engine GEO audit USD spend ($0.00125/answer vs $0.195 on Glasser.ai, 3.9x cheaper) versus $189-$499/mo GEO SaaS tools.",
         "annotations": {"title": "Compare GEO Audit USD TCO", "readOnlyHint": True, "destructiveHint": False, "idempotentHint": True, "openWorldHint": False},
         "inputSchema": {
             "type": "object",

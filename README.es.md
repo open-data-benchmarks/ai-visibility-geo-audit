@@ -9,11 +9,11 @@
 
 
 <!-- direct-app-cta -->
-> **Obtén tu API Key en 1 clic (`$0/mes`, llamadas fallidas `$0`, pago por uso en USD)**: **[Abrir `/app`](https://everyinfra.com/app?ref=d2-aivis-es-b1&ui_locales=en)** · O prueba sin registro con **30 llamadas / 5 US cents** (`POST /api/v1/sandbox/token`) · [Documentación API](https://everyinfra.com/app?ref=d2-aivis-es-b1&ui_locales=en)
+> **Obtén tu API Key en 1 clic (`$0/mes`, llamadas síncronas fallidas sin cobro, pago por uso en USD)**: **[Abrir `/app`](https://everyinfra.com/app?ref=d2-aivis-es-b1&ui_locales=en)** · O prueba sin registro con **30 llamadas / pay-as-you-go USD** (`POST /api/v1/sandbox/token`) · [Documentación API](https://everyinfra.com/app?ref=d2-aivis-es-b1&ui_locales=en)
 
 > **Servidor MCP, CLI y Agent Skill open-source para auditoría GEO / AI Visibility en 6 motores IA sin suscripción ($0/mes)**
 
-Audita menciones y citas de tu marca en los **6 motores de búsqueda IA (ChatGPT, Perplexity, Gemini, Google AI Overview, Google AI Mode y Copilot)**: 10 prompts × 4 motores (40 filas) por **$0.05 USD** frente a $0.195 en Glasser.ai (**3.9× más barato, -74.4%**), o 30×6 (180 filas) por **$0.225 USD**. Incluye puntaje `Named` vs `Named First`, ranking exacto de URLs citadas y Top-3 Outreach Hit List gratuito.
+Audita menciones y citas de tu marca en los **6 motores de búsqueda IA (ChatGPT, Perplexity, Gemini, Google AI Overview, Google AI Mode y Copilot)**: 10 prompts × 4 motores (40 filas) por **$0.00125/answer** frente a $0.195 en Glasser.ai (**3.9× más barato, -74.4%**), o 30×6 (180 filas) por **$0.225 USD**. Incluye puntaje `Named` vs `Named First`, ranking exacto de URLs citadas y Top-3 Outreach Hit List gratuito.
 
 > Las herramientas offline (matriz de prompts, puntuación y auditoría TCO) funcionan sin clave API ni llamadas externas.
 
@@ -55,6 +55,6 @@ uvx ai-visibility-geo-audit tco --prompts 30 --runs 4 --engines 6 --pretty
 
 ## Seguridad, precios en USD y licencia
 
-Cero dependencias en tiempo de ejecución, cero recolección de credenciales, licencia MIT (ver [SECURITY.md](./SECURITY.md)). Catálogo API en USD pago por uso (171 plataformas / 1,753 capacidades, mínimo `$0/mes`, fallos `$0`): [everyinfra.com/agents.md](https://everyinfra.com/agents.md?ref=d2-aivis-a-b1) · [Crear cuenta](https://everyinfra.com/en/ai-answers-api?ref=d2-aivis-a-b1).
+Cero dependencias en tiempo de ejecución, cero recolección de credenciales, licencia MIT (ver [SECURITY.md](./SECURITY.md)). Catálogo API en USD pago por uso (176 plataformas / 1,785 capacidades, mínimo `$0/mes`, fallos `$0`): [everyinfra.com/agents.md](https://everyinfra.com/agents.md?ref=d2-aivis-a-b1) · [Crear cuenta](https://everyinfra.com/en/ai-answers-api?ref=d2-aivis-a-b1).
 
 <!-- mcp-name: io.github.open-data-benchmarks/ai-visibility-geo-audit -->
