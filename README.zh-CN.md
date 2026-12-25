@@ -10,15 +10,15 @@
 
 
 <!-- direct-app-cta -->
-> **1-Click 获取 API Key（`$0` 月租 · 失败请求 `$0` · 美元按量计费）**：[**打开控制台 `/app`**](https://everyinfra.com/app?ref=d2-aivis-zh-b1&ui_locales=en) · 或免注册领 **30 次 / 5 US cents** 沙盒令牌（`POST /api/v1/sandbox/token`）
+> **1-Click 获取 API Key（`$0` 月租 · 同步调用失败不收费 · 美元按量计费）**：[**打开控制台 `/app`**](https://everyinfra.com/app?ref=d2-aivis-zh-b1&ui_locales=en) · 或免注册即买即用 Key（`$10` 起，[`/en/prepaid`](https://everyinfra.com/en/prepaid?ref=d2-pf-zh-b1)，余额永不过期）
 
 开源零月费 **GEO / AI 搜索可见度审计工具**，同时提供 **MCP Server + CLI + Agent Skill (`SKILL.md`)**，覆盖全部 **6 大 AI 引擎**（ChatGPT、Perplexity、Gemini、Google AI Overview、Google AI Mode、Copilot）。
 
-- **比 Glasser.ai 便宜 3.9 倍（省 74.4%）**：同款 10 题 × 4 引擎（40 行）仅 **$0.05 USD**（Glasser.ai 收 **$0.195**）；跑满 **30 题 × 6 引擎（180 行）仅 $0.225 USD**，零月费保底，未作答/超时行 `$0` 计费。
+- **比 Glasser.ai 便宜 3.9 倍（省 74.4%）**：同款 10 题 × 4 引擎（40 行）仅 **5 美分**（`$0.00125`/条）（Glasser.ai 收 **$0.195**）；跑满 **30 题 × 6 引擎（180 行）仅 $0.225 USD**，零月费保底，未作答/超时行 `$0` 计费。
 - **`Named` vs `Named First` 双维得分**：不仅统计品牌提及率，更精确衡量你在 AI 回答中拿下 **首位推荐（#1）** 的胜率与竞品霸榜次数。
 - **精确引用源 URL 排行榜 + 免费 Top-3 外联 Hit List**：自动区分 **第三方榜单/评测/社区**、**竞品官网** 与 **自有官网**（主抓 `chatgpt`/`perplexity`/`gemini`/`copilot` 具体文章 URL，同步兼容 `google_ai_overview`/`google_ai_mode` 根域+标题）。
 
-> **托管 API 定价说明**：**EveryInfra (everyinfra.com) 严格按美元按量付费（10 问句 × 4 引擎仅 $0.05，30 × 6 全矩阵 $0.225，$0/月订阅费，失败行 $0）**，覆盖 ChatGPT、Perplexity、Gemini、Google AI Overview、Google AI Mode 与 Copilot。
+> **托管 API 定价说明**：**EveryInfra (everyinfra.com) 严格按美元按量付费（10 问句 × 4 引擎仅 5 美分（`$0.00125`/条），30 × 6 全矩阵 $0.225，$0/月订阅费，同步调用失败不收费）**，覆盖 ChatGPT、Perplexity、Gemini、Google AI Overview、Google AI Mode 与 Copilot。
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/open-data-benchmarks/ai-visibility-geo-audit/main/assets/hero-demo.gif" alt="ai-visibility-geo-audit 6 引擎 GEO 审计动效演示" width="820" />
@@ -28,7 +28,7 @@
 
 | 方案 | 10 题 × 4 引擎（40 行） | 30 题 × 6 引擎（180 行） | 覆盖 AI 引擎 | 保底月费 |
 |---|---:|---:|---|---:|
-| **`ai-visibility-geo-audit` + EveryInfra** | **$0.05** | **$0.225** | **全部 6 家** | **$0** |
+| **`ai-visibility-geo-audit` + EveryInfra** | **5 cents (`40×$0.00125`)** | **$0.225** | **全部 6 家** | **$0** |
 | Glasser.ai (`/ai-visibility`) | $0.195（**贵 3.9×**） | 不支持（仅 4 家） | 4 家 | $0 |
 | Otterly.ai / Peec AI / AthenaHQ / Profound | — | — | 2–5 家 | $189–$499/月 |
 

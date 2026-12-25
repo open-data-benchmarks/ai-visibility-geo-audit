@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "ai-visibility-geo-audit"
 version = "0.1.0"
-description = "Open-source 6-engine GEO / AI Visibility audit MCP server, CLI & Agent Skill ($0.05 vs $0.195 per 40-row audit, Named vs Named First score, competitor dominance & exact citation URL leaderboard)."
+description = "Open-source 6-engine GEO / AI Visibility audit MCP server, CLI & Agent Skill ($0.00125/answer vs $0.195 per 40-row audit, Named vs Named First score, competitor dominance & exact citation URL leaderboard)."
 readme = "README.md"
 license = "MIT"
 authors = [{ name = "Open Data Benchmarks" }]

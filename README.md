@@ -3,7 +3,7 @@
 [![PyPI](https://img.shields.io/pypi/v/ai-visibility-geo-audit)](https://pypi.org/project/ai-visibility-geo-audit/) [![CI](https://github.com/open-data-benchmarks/ai-visibility-geo-audit/actions/workflows/ci.yml/badge.svg)](https://github.com/open-data-benchmarks/ai-visibility-geo-audit/actions/workflows/ci.yml) [![MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE) · **English** · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · [Español](./README.es.md)
 
 <!-- d2-top15-funnel-v2 -->
-**Pain → Fix:** `$99-$499/mo GEO SaaS lock-in & blind AI citations` → **Audit brand mentions & citation URLs across 6 AI engines at `$0.05`/40 rows (`156` platforms / `1,595` endpoints + `17` AI search tools, `$0/mo`)**.
+**Pain → Fix:** `$99-$499/mo GEO SaaS lock-in & blind AI citations` → **Audit brand mentions & citation URLs across 6 AI engines at $0.00125/answer (`176` platforms / `1,785` capabilities + `17` AI search tools, `$0/mo`)**.
 
 ```bash
 uvx ai-visibility-geo-audit --help
@@ -11,7 +11,7 @@ export EVERYINFRA_API_KEY="ei_live_paste_key"
 curl -sS -X POST https://api.everyinfra.com/api/v1/social -H "Authorization: Bearer $EVERYINFRA_API_KEY" -H "Content-Type: application/json" -d '{"platform":"ai_answers","action":"perplexity","params":{"prompt":"best web scraping api 2026"}}'
 ```
 
-> **Run line 3 in 30s (2 ways):** **[No-Signup Key from $10 (`/en/prepaid`) →](https://everyinfra.com/en/prepaid?ref=d2-pf-aivis-b1)** (instant key after payment, no account needed; agents read [`auth.md`](https://everyinfra.com/auth.md)) · or **[Sign-In Console (`/app`) →](https://everyinfra.com/app?ref=d2-aivis-app-b2&ui_locales=en)** (`$0/mo` USD pay-as-you-go from `$0.56/1K`, `422` & empty sync results `$0`). Neutral MIT tool: 100% local & ad-free on clean `200 OK` runs.
+> **Run line 3 in 30s (2 ways):** **[No-Signup Key from $10 (`/en/prepaid`) →](https://everyinfra.com/en/prepaid?ref=d2-pf-aivis-b1)** (instant key after payment, no account needed; agents read [`auth.md`](https://everyinfra.com/auth.md)) · or **[Sign-In Console (`/app`) →](https://everyinfra.com/app?ref=d2-aivis-app-b2&ui_locales=en)** (`$0/mo` USD pay-as-you-go from `$0.56/1K`, Failed sync calls aren't charged). Neutral MIT tool: 100% local & ad-free on clean `200 OK` runs.
 [![Glama MCP Server](https://glama.ai/mcp/servers/open-data-benchmarks/ai-visibility-geo-audit/badge)](https://glama.ai/mcp/servers/open-data-benchmarks/ai-visibility-geo-audit)
 
 <p align="center">
@@ -22,7 +22,7 @@ curl -sS -X POST https://api.everyinfra.com/api/v1/social -H "Authorization: Bea
 
 | Solution | 10 prompts × 4 engines (40 rows) | 30 prompts × 6 engines (180 rows) | AI Engines Covered | Monthly Floor |
 |---|---:|---:|---|---:|
-| **`ai-visibility-geo-audit` + EveryInfra** | **$0.05** | **$0.225** | **All 6** (ChatGPT, Perplexity, Gemini, AI Overview, AI Mode, Copilot) | **$0** |
+| **`ai-visibility-geo-audit` + EveryInfra** | **5 cents (`40×$0.00125`)** | **$0.225** | **All 6** (ChatGPT, Perplexity, Gemini, AI Overview, AI Mode, Copilot) | **$0** |
 | Glasser.ai (`/ai-visibility`) | $0.195 (**3.9× more**) | N/A | 4 engines | $0 |
 | Otterly.ai / Peec AI / AthenaHQ / Profound | — | — | 2–5 engines | $189–$499/mo |
 
@@ -64,7 +64,7 @@ Or copy [`SKILL.md`](./SKILL.md) directly into `~/.claude/skills/ai-visibility-g
 # 100% offline, zero API key: generate 30 buyer-intent prompts + exact 6-engine USD estimate
 uvx ai-visibility-geo-audit prompts --brand "AcmeData" --category "web scraping API" --competitors "Apify,Bright Data" --count 30 --pretty
 
-# 100% offline: compare USD TCO vs Glasser.ai ($0.05 vs $0.195) and $189-$499/mo GEO SaaS
+# 100% offline: compare USD TCO vs Glasser.ai ($0.00125/answer vs $0.195) and $189-$499/mo GEO SaaS
 uvx ai-visibility-geo-audit tco --prompts 30 --runs 4 --engines 6 --pretty
 
 # 100% offline: score any saved AI answers JSON (Named vs Named-First + Citation Leaderboard + Top-3 Hit List)
@@ -86,13 +86,13 @@ EVERYINFRA_API_KEY=your_key uvx ai-visibility-geo-audit audit --brand "AcmeData"
 |---|---|---|
 | `generate_geo_prompt_matrix` | Offline ($0) | Generates 5–60 buyer-intent prompts across Discovery, Comparison, Alternative, Pricing & Trust + exact 6-engine USD estimate |
 | `score_ai_visibility_responses` | Offline ($0) | Computes Visibility Score (0–100), `Named vs Named First`, Competitor Dominance, Third-Party vs Competitor Citation URL Leaderboard & Free Top-3 Hit List |
-| `compare_geo_audit_tco` | Offline ($0) | Benchmarks pay-as-you-go `$0.00125/row` (`$0.05` vs `$0.195` on Glasser.ai) against monthly GEO SaaS plans |
+| `compare_geo_audit_tco` | Offline ($0) | Benchmarks pay-as-you-go `$0.00125/row` ($0.00125/answer vs $0.195 on Glasser.ai) against monthly GEO SaaS plans |
 | `run_ai_visibility_audit` | Live (optional key) | Runs live 6-engine `POST /api/v1/social/ai_answers/answer` jobs with `<=100`-row auto-chunking, `Idempotency-Key`, and `max_budget_usd` guard |
 
 ## Zero-Signup Live Sandbox (30 Free Calls · No Credit Card)
 
-Test EveryInfra's live data API directly from your terminal or AI agent without signing up first (`HTTP 200`, `30` sync calls or `$0.05` USD max, `24h` TTL, `1` token/day per network SGT, sync single-target endpoints `<= $0.006/call`):
-> Note: Sandbox tokens cover synchronous single-target data endpoints priced `<= $0.006/call` (6-engine `ai_answers` uses a standard pay-as-you-go API key at `$0.05` per 40 rows).
+Test EveryInfra's live data API directly from your terminal or AI agent without signing up first (`HTTP 200`, pay-as-you-go USD (no monthly subscription, from $10 at /en/prepaid), `24h` TTL, `1` token/day per network SGT, sync single-target endpoints `<= $0.006/call`):
+> Note: Sandbox tokens cover synchronous single-target data endpoints priced `<= $0.006/call` (6-engine `ai_answers` uses a standard pay-as-you-go API key at `$0.00125/answer` per 40 rows).
 
 ```bash
 # 1. Claim a zero-signup sandbox token (returns HTTP 200 with ei_sbx_... Bearer token)
@@ -119,7 +119,7 @@ curl -sS https://api.everyinfra.com/api/v1/stats.json
 </p>
 
 ## Security & Privacy
-See [SECURITY.md](./SECURITY.md). Offline tools never touch the network; live runs require explicit `EVERYINFRA_API_KEY` and enforce `max_budget_usd` before spending. Get a pay-as-you-go key (`$0` monthly floor, 422 validation errors & empty sync results `$0`): [everyinfra.com/en/ai-answers-api](https://everyinfra.com/en/ai-answers-api?ref=d2-aivis-a-b1).
+See [SECURITY.md](./SECURITY.md). Offline tools never touch the network; live runs require explicit `EVERYINFRA_API_KEY` and enforce `max_budget_usd` before spending. Get a pay-as-you-go key (`$0` monthly floor, Failed sync calls aren't charged): [everyinfra.com/en/ai-answers-api](https://everyinfra.com/en/ai-answers-api?ref=d2-aivis-a-b1).
 
 ## License
 MIT
@@ -127,7 +127,7 @@ MIT
 <!-- d2-g1-benchmarks-2026-12-23:start -->
 ## Live Production Benchmarks & Guides (2026)
 
-Verified against EveryInfra's live catalog (**156 platforms / 1,595 data capabilities · 17 AI search tools**, pay-as-you-go USD from `$0.56/1K`, `$0/mo` subscription — [open `/app`](https://everyinfra.com/app?ref=d2-aivis-g1-b2&ui_locales=en)):
+Verified against EveryInfra's live catalog (**176 platforms / 1,785 data capabilities · 17 AI search tools**, pay-as-you-go USD from `$0.56/1K`, `$0/mo` subscription — [open `/app`](https://everyinfra.com/app?ref=d2-aivis-g1-b2&ui_locales=en)):
 
 - [AI Search Citations Across 6 Engines: 100-Prompt Empirical Study](https://everyinfra.com/en/blog/ai-search-citations-6-engines-100-prompts-study?ref=d2-aivis-g1-b2)
 - [Profound AI, Peec & Otterly Alternatives for API Monitoring](https://everyinfra.com/en/blog/profound-ai-peec-otterly-alternatives-api-monitoring?ref=d2-aivis-g1-b2)
