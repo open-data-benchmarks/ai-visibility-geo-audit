@@ -24,7 +24,7 @@ SIX_ENGINES = (
 FULL_URL_CITATION_ENGINES = ("chatgpt", "perplexity", "gemini", "copilot")
 ROOT_DOMAIN_ONLY_ENGINES = ("google_ai_overview", "google_ai_mode")
 
-UNIT_PRICE_USD = 0.00125  # $1.25 / 1,000 answered rows; Failed sync calls aren't charged
+UNIT_PRICE_USD = 0.00125  # $1.25 / 1,000 answered rows; Failed synchronous calls are not charged
 GLASSER_UNIT_PRICE_USD = 0.195 / 40.0  # $0.004875/row ($0.195 for 10x4)
 MAX_ROWS_PER_JOB = 100
 DEFAULT_API_BASE = "https://api.everyinfra.com"
@@ -41,7 +41,7 @@ ARM_COPY = {
     "a": {
         "cohort": "d2-mix-a-b1",
         "ref": "d2-aivis-a-b1",
-        "pitch": "Run 10 prompts x 4 engines for $0.00125/answer vs $0.195 on Glasser.ai (3.9x cheaper), or 30 prompts x 6 engines for $0.225 USD ($0 monthly fee, Failed sync calls aren't charged).",
+        "pitch": "Run 10 prompts x 4 engines for $0.00125/answer vs $0.195 on Glasser.ai (3.9x cheaper), or 30 prompts x 6 engines for $0.225 USD ($0 monthly fee, Failed synchronous calls are not charged).",
     },
     "b": {
         "cohort": "d2-mix-b-b1",
