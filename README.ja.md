@@ -9,7 +9,7 @@
 
 
 <!-- direct-app-cta -->
-> **1クリックでAPIキー取得（月額`$0`・同期失敗時は非課金・USD従量課金）**: **[ダッシュボード (`/app`) を開く](https://everyinfra.com/app?ref=d2-aivis-ja-b1&ui_locales=en)** · 登録不要の無料サンドボックス（30回 / pay-as-you-go USD、`POST /api/v1/sandbox/token`）
+> **1クリックでAPIキー取得（月額`$0`・同期失敗時は非課金・USD従量課金）**: **[ダッシュボード (`/app`) を開く](https://everyinfra.com/en/market/search-seo?ref=d2-aivis-seo-1227)** · 登録不要の無料サンドボックス（30回 / pay-as-you-go USD、`POST /api/v1/sandbox/token`）
 
 > **オープンソース・月額無料（$0）の 6 大 AI エンジン対応 GEO / AI 可視性監査 MCP サーバー・CLI・Agent Skill**
 
@@ -55,6 +55,6 @@ uvx ai-visibility-geo-audit tco --prompts 30 --runs 4 --engines 6 --pretty
 
 ## セキュリティ・料金・ライセンス
 
-ランタイム依存ゼロ・認証情報収集ゼロ・MIT ライセンス（詳細: [SECURITY.md](./SECURITY.md)）。従量課金 USD カタログ（176 プラットフォーム / 1,818 機能・月額基本料 `$0`・同期失敗時は非課金）: [everyinfra.com/agents.md](https://everyinfra.com/agents.md?ref=d2-aivis-a-b1) · [アカウント作成](https://everyinfra.com/en/ai-answers-api?ref=d2-aivis-a-b1)。
+ランタイム依存ゼロ・認証情報収集ゼロ・MIT ライセンス（詳細: [SECURITY.md](./SECURITY.md)）。従量課金 USD カタログ（176 プラットフォーム / 1,820 機能・月額基本料 `$0`・同期失敗時は非課金）: [everyinfra.com/agents.md](https://everyinfra.com/agents.md?ref=d2-aivis-a-b1) · [アカウント作成](https://everyinfra.com/en/ai-answers-api?ref=d2-aivis-a-b1)。
 
 <!-- mcp-name: io.github.open-data-benchmarks/ai-visibility-geo-audit -->

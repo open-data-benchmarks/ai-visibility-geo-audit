@@ -10,7 +10,7 @@
 
 
 <!-- direct-app-cta -->
-> **1-Click 获取 API Key（`$0` 月租 · 同步调用失败不收费 · 美元按量计费）**：[**打开控制台 `/app`**](https://everyinfra.com/app?ref=d2-aivis-zh-b1&ui_locales=en) · 或免注册即买即用 Key（`$10` 起，[`/en/prepaid`](https://everyinfra.com/en/prepaid?ref=d2-pf-zh-b1)，余额永不过期）
+> **1-Click 获取 API Key（`$0` 月租 · 同步调用失败不收费 · 美元按量计费）**：[**打开控制台 `/app`**](https://everyinfra.com/en/market/search-seo?ref=d2-aivis-seo-1227) · 或免注册即买即用 Key（`$10` 起，[`/en/prepaid`](https://everyinfra.com/en/prepaid?ref=d2-pf-zh-b1)，余额永不过期）
 
 开源零月费 **GEO / AI 搜索可见度审计工具**，同时提供 **MCP Server + CLI + Agent Skill (`SKILL.md`)**，覆盖全部 **6 大 AI 引擎**（ChatGPT、Perplexity、Gemini、Google AI Overview、Google AI Mode、Copilot）。
 
