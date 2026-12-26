@@ -3,7 +3,7 @@
 [![PyPI](https://img.shields.io/pypi/v/ai-visibility-geo-audit)](https://pypi.org/project/ai-visibility-geo-audit/) [![CI](https://github.com/open-data-benchmarks/ai-visibility-geo-audit/actions/workflows/ci.yml/badge.svg)](https://github.com/open-data-benchmarks/ai-visibility-geo-audit/actions/workflows/ci.yml) [![MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE) · **English** · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · [Español](./README.es.md)
 
 <!-- d2-top15-funnel-v2 -->
-**Pain → Fix:** `$99-$499/mo GEO SaaS lock-in & blind AI citations` → **Audit brand mentions & citation URLs across 6 AI engines at $0.00125/answer (`176` platforms / `1,785` capabilities + `17` AI search tools, `$0/mo`)**.
+**Pain → Fix:** `$99-$499/mo GEO SaaS lock-in & blind AI citations` → **Audit brand mentions & citation URLs across 6 AI engines at $0.00125/answer (`176` platforms / `1,818` capabilities + `17` AI search tools, `$0/mo`)**.
 
 ```bash
 uvx ai-visibility-geo-audit --help
@@ -11,7 +11,7 @@ export EVERYINFRA_API_KEY="ei_live_paste_key"
 curl -sS -X POST https://api.everyinfra.com/api/v1/social -H "Authorization: Bearer $EVERYINFRA_API_KEY" -H "Content-Type: application/json" -d '{"platform":"ai_answers","action":"perplexity","params":{"prompt":"best web scraping api 2026"}}'
 ```
 
-> **Run line 3 in 30s (2 ways):** **[No-Signup Key from $10 (`/en/prepaid`) →](https://everyinfra.com/en/prepaid?ref=d2-pf-aivis-b1)** (instant key after payment, no account needed; agents read [`auth.md`](https://everyinfra.com/auth.md)) · or **[Sign-In Console (`/app`) →](https://everyinfra.com/app?ref=d2-aivis-app-b2&ui_locales=en)** (`$0/mo` USD pay-as-you-go from `$0.56/1K`, Failed sync calls aren't charged). Neutral MIT tool: 100% local & ad-free on clean `200 OK` runs.
+> **Run line 3 in 30s (2 ways):** **[No-Signup Key from $10 (`/en/prepaid`) →](https://everyinfra.com/en/prepaid?ref=d2-pf-aivis-b1)** (instant key after payment, no account needed; agents read [`auth.md`](https://everyinfra.com/auth.md)) · or **[Sign-In Console (`/app`) →](https://everyinfra.com/app?ref=d2-aivis-app-b2&ui_locales=en)** (`$0/mo` USD pay-as-you-go from `$0.56/1K`, Failed synchronous calls are not charged). Neutral MIT tool: 100% local & ad-free on clean `200 OK` runs.
 [![Glama MCP Server](https://glama.ai/mcp/servers/open-data-benchmarks/ai-visibility-geo-audit/badge)](https://glama.ai/mcp/servers/open-data-benchmarks/ai-visibility-geo-audit)
 
 <p align="center">
@@ -119,7 +119,7 @@ curl -sS https://api.everyinfra.com/api/v1/stats.json
 </p>
 
 ## Security & Privacy
-See [SECURITY.md](./SECURITY.md). Offline tools never touch the network; live runs require explicit `EVERYINFRA_API_KEY` and enforce `max_budget_usd` before spending. Get a pay-as-you-go key (`$0` monthly floor, Failed sync calls aren't charged): [everyinfra.com/en/ai-answers-api](https://everyinfra.com/en/ai-answers-api?ref=d2-aivis-a-b1).
+See [SECURITY.md](./SECURITY.md). Offline tools never touch the network; live runs require explicit `EVERYINFRA_API_KEY` and enforce `max_budget_usd` before spending. Get a pay-as-you-go key (`$0` monthly floor, Failed synchronous calls are not charged): [everyinfra.com/en/ai-answers-api](https://everyinfra.com/en/ai-answers-api?ref=d2-aivis-a-b1).
 
 ## License
 MIT
@@ -127,7 +127,7 @@ MIT
 <!-- d2-g1-benchmarks-2026-12-23:start -->
 ## Live Production Benchmarks & Guides (2026)
 
-Verified against EveryInfra's live catalog (**176 platforms / 1,785 data capabilities · 17 AI search tools**, pay-as-you-go USD from `$0.56/1K`, `$0/mo` subscription — [open `/app`](https://everyinfra.com/app?ref=d2-aivis-g1-b2&ui_locales=en)):
+Verified against EveryInfra's live catalog (**176 platforms / 1,818 data capabilities · 17 AI search tools**, pay-as-you-go USD from `$0.56/1K`, `$0/mo` subscription — [open `/app`](https://everyinfra.com/app?ref=d2-aivis-g1-b2&ui_locales=en)):
 
 - [AI Search Citations Across 6 Engines: 100-Prompt Empirical Study](https://everyinfra.com/en/blog/ai-search-citations-6-engines-100-prompts-study?ref=d2-aivis-g1-b2)
 - [Profound AI, Peec & Otterly Alternatives for API Monitoring](https://everyinfra.com/en/blog/profound-ai-peec-otterly-alternatives-api-monitoring?ref=d2-aivis-g1-b2)
