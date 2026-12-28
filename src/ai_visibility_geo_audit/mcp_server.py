@@ -132,7 +132,7 @@ def serve_stdio() -> None:
                     "result": {
                         "protocolVersion": "2024-11-05",
                         "capabilities": {"tools": {"listChanged": False}},
-                        "serverInfo": {"name": "ai-visibility-geo-audit", "version": "0.1.0"},
+                        "serverInfo": {"name": "ai-visibility-geo-audit", "version": "0.1.1"},
                     },
                 }
             elif method == "tools/list":

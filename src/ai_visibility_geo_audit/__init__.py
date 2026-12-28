@@ -11,7 +11,7 @@ from .core import (
     score_ai_visibility_responses,
 )
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 __all__ = [
     "SIX_ENGINES",
     "FULL_URL_CITATION_ENGINES",

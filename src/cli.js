@@ -79,7 +79,7 @@ export async function runCli(argv = process.argv.slice(2)) {
   }
 
   if (cmd === "help" || opts.help) {
-    console.log(`ai-visibility-geo-audit v0.1.0 — Open-source 6-engine GEO / AI Visibility CLI & MCP
+    console.log(`ai-visibility-geo-audit v0.1.1 — Open-source 6-engine GEO / AI Visibility CLI & MCP
 
 Commands:
   prompts --brand <name> --category <cat> [--competitors "A,B"] [--count 30] [--pretty]

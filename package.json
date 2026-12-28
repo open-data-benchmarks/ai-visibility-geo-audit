@@ -1,6 +1,6 @@
 {
   "name": "ai-visibility-geo-audit",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "mcpName": "io.github.open-data-benchmarks/ai-visibility-geo-audit",
   "description": "Open-source GEO / AI Visibility audit MCP server, CLI & Agent Skill across 6 AI engines (ChatGPT, Perplexity, Gemini, Google AI Overview, Google AI Mode, Copilot) with brand visibility score, competitor dominance & citation URL leaderboard.",
   "type": "module",

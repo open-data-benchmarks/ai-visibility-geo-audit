@@ -9,7 +9,7 @@ import {
 
 const SERVER_INFO = {
   name: "ai-visibility-geo-audit",
-  version: "0.1.0",
+  version: "0.1.1",
 };
 
 export const TOOLS = [
