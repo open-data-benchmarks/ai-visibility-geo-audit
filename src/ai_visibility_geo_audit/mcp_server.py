@@ -130,7 +130,7 @@ def serve_stdio() -> None:
                     "jsonrpc": "2.0",
                     "id": mid,
                     "result": {
-                        "protocolVersion": "2024-11-05",
+                        "protocolVersion": "2025-11-25",
                         "capabilities": {"tools": {"listChanged": False}},
                         "serverInfo": {"name": "ai-visibility-geo-audit", "version": "0.1.1"},
                     },
