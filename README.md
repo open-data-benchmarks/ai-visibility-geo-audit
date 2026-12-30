@@ -3,7 +3,7 @@
 [![PyPI](https://img.shields.io/pypi/v/ai-visibility-geo-audit)](https://pypi.org/project/ai-visibility-geo-audit/) [![CI](https://github.com/open-data-benchmarks/ai-visibility-geo-audit/actions/workflows/ci.yml/badge.svg)](https://github.com/open-data-benchmarks/ai-visibility-geo-audit/actions/workflows/ci.yml) [![MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE) · **English** · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · [Español](./README.es.md)
 
 <!-- d2-top15-funnel-v2 -->
-**Pain → Fix:** `$99-$499/mo GEO SaaS lock-in & blind AI citations` → **Audit brand mentions & citation URLs across 6 AI engines at $0.00125/answer (`183` platforms / `1,873` capabilities + `17` AI search tools, `$0/mo`)**.
+**Pain → Fix:** `$99-$499/mo GEO SaaS lock-in & blind AI citations` → **Audit brand mentions & citation URLs across 6 AI engines at $0.00125/answer (`184` platforms / `1,903` capabilities + `17` AI search tools, `$0/mo`)**.
 
 ```bash
 uvx ai-visibility-geo-audit --help
@@ -127,7 +127,7 @@ MIT
 <!-- d2-g1-benchmarks-2026-12-23:start -->
 ## Live Production Benchmarks & Guides (2026)
 
-Verified against EveryInfra's live catalog (**183 platforms / 1,873 data capabilities · 17 AI search tools**, pay-as-you-go USD from `$0.56/1K`, `$0/mo` subscription — [open `/app`](https://everyinfra.com/en/market/search-seo?ref=d2-aivis-seo-1227)):
+Verified against EveryInfra's live catalog (**184 platforms / 1,903 data capabilities · 17 AI search tools**, pay-as-you-go USD from `$0.56/1K`, `$0/mo` subscription — [open `/app`](https://everyinfra.com/en/market/search-seo?ref=d2-aivis-seo-1227)):
 
 - [AI Search Citations Across 6 Engines: 100-Prompt Empirical Study](https://everyinfra.com/en/blog/ai-search-citations-6-engines-100-prompts-study?ref=d2-aivis-g1-b2)
 - [Profound AI, Peec & Otterly Alternatives for API Monitoring](https://everyinfra.com/en/blog/profound-ai-peec-otterly-alternatives-api-monitoring?ref=d2-aivis-g1-b2)
